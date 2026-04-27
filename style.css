@@ -1,0 +1,119 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(to right, #141e30, #243b55);
+    margin: 0;
+    padding: 0;
+    color: white;
+}
+
+/* Center Container */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Login Card */
+.card {
+    background: rgba(0, 0, 0, 0.8);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+    width: 320px;
+    text-align: center;
+    backdrop-filter: blur(10px);
+}
+
+.card h2 {
+    margin-bottom: 20px;
+    color: #ffcc00;
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    font-size: 15px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+}
+
+/* Button */
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+    border: none;
+    border-radius: 6px;
+    background: linear-gradient(to right, #ff512f, #dd2476);
+    color: white;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.05);
+    background: linear-gradient(to right, #dd2476, #ff512f);
+}
+
+/* Movie Page */
+#moviePage {
+    display: none;
+    padding: 20px;
+}
+
+/* Search Bar */
+#searchBar {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    border: none;
+    font-size: 16px;
+}
+
+/* Movie Grid */
+#movieList {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+}
+
+/* Movie Card */
+.movie-card {
+    background: #1c1c1c;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.6);
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 10px;
+    transition: 0.3s;
+}
+
+.movie-card:hover {
+    transform: translateY(-8px) scale(1.03);
+}
+
+/* Movie Image */
+.movie-card img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+}
+
+/* Movie Title */
+.movie-card h3 {
+    margin: 10px;
+    font-size: 18px;
+}
+
+/* Movie Year */
+.movie-card p {
+    color: #bbb;
+    font-size: 14px;
+}
